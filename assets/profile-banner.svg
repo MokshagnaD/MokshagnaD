@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" role="img" aria-labelledby="title desc">
+  <title id="title">Mokshagna D</title>
+  <desc id="desc">Applied machine learning, data engineering and secure systems</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101a2c"/>
+      <stop offset="1" stop-color="#192947"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="240" rx="18" fill="url(#background)"/>
+  <path d="M0 186H880" stroke="#3c526e"/>
+  <g fill="none" stroke="#86e6ca" stroke-width="2">
+    <path d="M654 126l38-44 44 22 50-52 42 29M692 82l21 58 23-36 53 32 39-55M736 104l50-52 3 84" opacity=".55"/>
+    <circle cx="654" cy="126" r="4"/><circle cx="692" cy="82" r="6"/><circle cx="713" cy="140" r="4"/><circle cx="736" cy="104" r="7"/><circle cx="786" cy="52" r="5"/><circle cx="789" cy="136" r="4"/><circle cx="828" cy="81" r="6"/>
+  </g>
+  <text x="42" y="65" fill="#9cecd6" font-family="monospace" font-size="20" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+  <text x="39" y="141" fill="#f5f8ff" font-family="system-ui,sans-serif" font-weight="700" font-size="66">Mokshagna D</text>
+  <text x="42" y="219" fill="#d4e3fb" font-family="system-ui,sans-serif" font-size="24">Applied ML  ·  Data engineering  ·  Secure systems</text>
+</svg>
