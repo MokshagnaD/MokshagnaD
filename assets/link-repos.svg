@@ -2,19 +2,19 @@
 <title id="title">Repositories</title>
 <desc id="desc">Open Repositories</desc>
 <defs>
- <linearGradient id="night" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#160f1b"/><stop offset=".47" stop-color="#211321"/><stop offset="1" stop-color="#140f1d"/></linearGradient>
- <linearGradient id="gold" x1=".11" y1=".05" x2=".88" y2=".85"><stop stop-color="#ffdec3"/><stop offset=".29" stop-color="#edaa7e"/><stop offset=".55" stop-color="#ffedce"/><stop offset=".83" stop-color="#cc785d"/><stop offset="1" stop-color="#f5ac99"/></linearGradient>
- <linearGradient id="edge" x2="1" y2=".4"><stop stop-color="#814e54"/><stop offset=".45" stop-color="#482b41"/><stop offset="1" stop-color="#855461"/></linearGradient>
- <linearGradient id="trail"><stop stop-color="#ffbe8b" stop-opacity="0"/><stop offset=".52" stop-color="#f19c7e" stop-opacity=".7"/><stop offset="1" stop-color="#ffbbe5" stop-opacity="0"/></linearGradient>
- <radialGradient id="light"><stop stop-color="#a94653" stop-opacity=".56"/><stop offset=".54" stop-color="#74273f" stop-opacity=".3"/><stop offset="1" stop-color="#612053" stop-opacity="0"/></radialGradient>
- <radialGradient id="nebula"><stop stop-color="#7e397e" stop-opacity=".34"/><stop offset="1" stop-color="#49265a" stop-opacity="0"/></radialGradient>
- <radialGradient id="flare"><stop stop-color="#fffae4"/><stop offset=".16" stop-color="#ffbd83" stop-opacity=".95"/><stop offset="1" stop-color="#ff6434" stop-opacity="0"/></radialGradient>
+ <linearGradient id="night" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#041817"/><stop offset=".47" stop-color="#092828"/><stop offset="1" stop-color="#061f26"/></linearGradient>
+ <linearGradient id="gold" x1=".11" y1=".05" x2=".88" y2=".85"><stop stop-color="#c6fff1"/><stop offset=".29" stop-color="#57efc4"/><stop offset=".55" stop-color="#f1fffb"/><stop offset=".83" stop-color="#3bcbda"/><stop offset="1" stop-color="#50ddfc"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2=".4"><stop stop-color="#196e67"/><stop offset=".45" stop-color="#114b48"/><stop offset="1" stop-color="#26848f"/></linearGradient>
+ <linearGradient id="trail"><stop stop-color="#57efc4" stop-opacity="0"/><stop offset=".52" stop-color="#57efc4" stop-opacity=".7"/><stop offset="1" stop-color="#50ddfc" stop-opacity="0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#069b83" stop-opacity=".56"/><stop offset=".54" stop-color="#077a6a" stop-opacity=".3"/><stop offset="1" stop-color="#0383b6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="nebula"><stop stop-color="#0383b6" stop-opacity=".34"/><stop offset="1" stop-color="#084340" stop-opacity="0"/></radialGradient>
+ <radialGradient id="flare"><stop stop-color="#f1fffb"/><stop offset=".16" stop-color="#57efc4" stop-opacity=".95"/><stop offset="1" stop-color="#24ffbd" stop-opacity="0"/></radialGradient>
  <clipPath id="cut"><rect width="367" height="82" rx="18"/></clipPath>
 </defs>
 
 <g clip-path="url(#cut)">
 <rect x="0" y="0" width="367" height="82" rx="18" fill="url(#night)" />
-<ellipse cx="36" cy="20" rx="147" ry="120" fill="url(#light)" opacity=".76"/><g transform="translate(44 41) scale(0.83)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M-11-20H18V12H-11Q-17 12-17 18V-14Q-17-20-11-20ZM-17 18Q-17 22-11 22H18V12M-8-10H8M-8-3H4"/></g><text x="185" y="52" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="33" fill="#fff2e5" text-anchor="middle" font-weight="600">Repositories</text><path transform="translate(328 41) scale(0.87)" d="M-10 10L10-10M-9-10H10V9" stroke="#ffceac" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="36" cy="20" rx="147" ry="120" fill="url(#light)" opacity=".76"/><g transform="translate(44 41) scale(0.83)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M-11-20H18V12H-11Q-17 12-17 18V-14Q-17-20-11-20ZM-17 18Q-17 22-11 22H18V12M-8-10H8M-8-3H4"/></g><text x="185" y="52" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="33" fill="#f1fffb" text-anchor="middle" font-weight="600">Repositories</text><path transform="translate(328 41) scale(0.87)" d="M-10 10L10-10M-9-10H10V9" stroke="#c6fff1" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <rect x="1" y="1" width="365" height="80" rx="17" fill="none" stroke="url(#edge)" stroke-width="2"/>
 </svg>

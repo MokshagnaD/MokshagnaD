@@ -21,6 +21,10 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 
 [3D Skull Reconstruction](https://github.com/MokshagnaD/3D-Skull-Reconstruction) · [From CT scans to STL meshes](notes/reconstruction.md)
 
+<a href="https://github.com/MokshagnaD/AI-Based-Tumor-Detection"><picture><source media="(max-width: 600px)" srcset="assets/brain-mri-mobile.svg"><img width="100%" src="assets/brain-mri.svg" alt="Brain MRI analysis. DenseNet121 flags possible tumors in MRI slices and U-Net outlines the suspected tumor region. Built with PyTorch using BraTS 2020 data."></picture></a>
+
+[Brain MRI Analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection) · [DenseNet121 classifier](https://github.com/MokshagnaD/AI-Based-Tumor-Detection/blob/main/dense_net_code.py) · [U-Net segmentation](https://github.com/MokshagnaD/AI-Based-Tumor-Detection/blob/main/unet_complete.py)
+
 <a href="https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS"><picture><source media="(max-width: 600px)" srcset="assets/traffic-mobile.svg"><img width="100%" src="assets/traffic.svg" alt="Network intrusion detection. I compared two classifiers on 96,000 real traffic flows. The XGBoost baseline reached 97.12% accuracy."></picture></a>
 
 [Network Intrusion Detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS) · [Baseline and augmented model results](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS/blob/main/results/evaluation_metrics.json)
@@ -28,7 +32,6 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 <details>
 <summary><strong>More projects</strong></summary>
 
-- [Brain MRI analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection) combines DenseNet121 for classification with U-Net for segmentation.
 - [Nukkad Natak Studio](https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG) generates bilingual rehearsal scripts in English and one of nine Indian languages.
 - [Secure IoT office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office) simulates staff permissions for door locks and climate controls.
 - [Flight delay analysis](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML) uses Spark to compare airline delay patterns.
