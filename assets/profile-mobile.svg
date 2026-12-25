@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mokshagna D</title>
+  <desc id="desc">Machine learning and computer vision. A beam scans a set of translucent, layered contour maps.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .scanner { animation: sweep 8s ease-in-out infinite; }
+      .slice { animation: float 8s ease-in-out infinite; }
+      .point { animation: pulse 4s ease-in-out infinite; }
+    }
+    @keyframes sweep { 0%,100% {transform:translateX(-83px)} 50% {transform:translateX(83px)} }
+    @keyframes float { 0%,100% {transform:translateY(3px)} 50% {transform:translateY(-7px)} }
+    @keyframes pulse { 0%,100% {opacity:.4} 50% {opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".15">
+      <stop stop-color="#091519"/><stop offset=".53" stop-color="#08171f"/><stop offset="1" stop-color="#081222"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#07727a" stop-opacity=".62"/><stop offset="1" stop-color="#0a5668" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#2748cf" stop-opacity=".47"/><stop offset="1" stop-color="#2347c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#174e58" stop-opacity=".96"/><stop offset=".47" stop-color="#0a2730" stop-opacity=".91"/><stop offset="1" stop-color="#12656c" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".1" y1="0" x2=".8" y2="1">
+      <stop stop-color="#4ea1be"/><stop offset=".45" stop-color="#8efbe4"/><stop offset="1" stop-color="#4ef4d4"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="-90" y1="-50" x2="80" y2="95">
+      <stop stop-color="#409bba"/><stop offset=".42" stop-color="#81ffdc"/><stop offset=".84" stop-color="#47c4e6"/><stop offset="1" stop-color="#919cfa"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#3cfbe4" stop-opacity="0"/><stop offset="1" stop-color="#64ffcd" stop-opacity=".53"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".19" stop-color="white"/><stop offset=".87" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".25"/>
+    </linearGradient>
+    <mask id="marks" maskUnits="userSpaceOnUse" x="-314" y="-190" width="630" height="470"><rect x="-314" y="-190" width="630" height="470" fill="url(#fade)"/></mask>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#5fbcca" fill-opacity=".21"/>
+    </pattern>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0H20" fill="none" stroke="#86d6ed" stroke-width=".75" stroke-opacity=".4"/>
+    </pattern>
+    <rect id="tile" x="-106" y="-106" width="212" height="212" rx="10"/>
+    <clipPath id="cut"><rect x="-106" y="-106" width="212" height="212" rx="10"/></clipPath>
+    <clipPath id="round"><rect width="760" height="300" rx="22"/></clipPath>
+    <path id="band" d="M-72-45 C-51-54-45-94-12-84 S16-44 54-54 S93-14 72 5 S84 35 56 59 S20 61-2 75 S-46 95-54 58 S-93 38-85 9 S-107-33-72-45Z"/>
+    <g id="contours" fill="none">
+      <use xlink:href="#band" transform="translate(0.0 0.0) rotate(0) scale(1.000)" stroke-width="2.20"/>
+      <use xlink:href="#band" transform="translate(0.8 -0.6) rotate(2) scale(0.941)" stroke-width="1.22"/>
+      <use xlink:href="#band" transform="translate(1.7 -1.2) rotate(4) scale(0.882)" stroke-width="1.30"/>
+      <use xlink:href="#band" transform="translate(2.5 -1.8) rotate(6) scale(0.823)" stroke-width="1.40"/>
+      <use xlink:href="#band" transform="translate(3.4 -2.4) rotate(8) scale(0.764)" stroke-width="2.88"/>
+      <use xlink:href="#band" transform="translate(4.3 -3.0) rotate(10) scale(0.705)" stroke-width="1.63"/>
+      <use xlink:href="#band" transform="translate(5.1 -3.6) rotate(12) scale(0.646)" stroke-width="1.78"/>
+      <use xlink:href="#band" transform="translate(6.0 -4.2) rotate(14) scale(0.587)" stroke-width="1.96"/>
+      <use xlink:href="#band" transform="translate(6.8 -4.8) rotate(16) scale(0.528)" stroke-width="4.17"/>
+      <use xlink:href="#band" transform="translate(7.6 -5.4) rotate(18) scale(0.469)" stroke-width="2.45"/>
+      <use xlink:href="#band" transform="translate(8.5 -6.0) rotate(20) scale(0.410)" stroke-width="2.80"/>
+      <use xlink:href="#band" transform="translate(9.3 -6.6) rotate(22) scale(0.351)" stroke-width="3.28"/>
+      <use xlink:href="#band" transform="translate(10.2 -7.2) rotate(24) scale(0.292)" stroke-width="7.53"/>
+      <use xlink:href="#band" transform="translate(11.0 -7.8) rotate(26) scale(0.233)" stroke-width="4.94"/>
+      <use xlink:href="#band" transform="translate(11.9 -8.4) rotate(28) scale(0.174)" stroke-width="6.61"/>
+      <use xlink:href="#band" transform="translate(12.8 -9.0) rotate(30) scale(0.115)" stroke-width="10.00"/>
+    </g>
+    <g id="under">
+      <use xlink:href="#tile" y="3.5" x="3.5" fill="#061732" stroke="currentColor" stroke-width="1.4"/>
+      <use xlink:href="#tile" fill="#0a223b" fill-opacity=".9" stroke="currentColor" stroke-width="1.75"/>
+      <use xlink:href="#tile" fill="url(#grid)"/>
+      <use xlink:href="#contours" stroke="currentColor" opacity=".68"/>
+      <path d="M-95 0H95M0-95V95" stroke="currentColor" stroke-dasharray="3 5"/>
+    </g>
+    <path id="cross" d="M-6 0H6M0-6V6" fill="none" stroke="#8cbac8" stroke-width="1.5"/>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="760" height="300" fill="url(#bg)"/>
+    <g transform="translate(596 126) scale(.691)">
+      <ellipse cy="1" rx="385" ry="246" fill="url(#halo)"/>
+      <ellipse cy="160" rx="318" ry="140" fill="url(#blue)"/>
+      <g mask="url(#marks)">
+      <rect x="-310" y="-185" width="620" height="460" fill="url(#dots)"/>
+      <g fill="none" stroke="#6ab8cf" stroke-opacity=".24" stroke-width="1">
+        <path d="M-310 137L300 -119M-313 -123L310 137M-313-15L310 245M-310 245L310-15"/>
+        <path d="M-207-38V166M207-38V166M0-124V245" stroke-dasharray="4 7"/>
+      </g>
+      </g>
+      <g opacity=".7">
+        <use xlink:href="#cross" x="-207" y="-87"/><use xlink:href="#cross" x="207" y="-87"/>
+        <use xlink:href="#cross" x="-207" y="193"/><use xlink:href="#cross" x="207" y="193"/>
+      </g>
+      <use xlink:href="#under" color="#6e88ff" transform="matrix(1 .42 -1 .42 0 108)"/>
+      <use xlink:href="#under" color="#4aa8fa" transform="matrix(1 .42 -1 .42 0 72)"/>
+      <use xlink:href="#under" color="#50d3e5" transform="matrix(1 .42 -1 .42 0 36)"/>
+      <g class="slice">
+        <g transform="matrix(1 .42 -1 .42 0 0)">
+          <use xlink:href="#tile" x="4" y="4" fill="#0a505f" stroke="#46b5c8" stroke-width="1.6"/>
+          <use xlink:href="#tile" fill="url(#glass)" stroke="url(#edge)" stroke-width="2.6"/>
+          <use xlink:href="#tile" fill="url(#grid)"/>
+          <use xlink:href="#contours" stroke="url(#line)"/>
+          <g clip-path="url(#cut)">
+            <g class="scanner">
+              <rect x="-40" y="-106" width="40" height="212" fill="url(#beam)"/>
+              <path d="M0-106V106" stroke="#dafef2" stroke-width="2.8"/>
+              <circle cy="103" r="4" fill="#dffff6"/>
+            </g>
+          </g>
+          <path d="M-94-72V-94H-72M94-72V-94H72M-94 72V94H-72M94 72V94H72" stroke="#bcfff4" stroke-width="2.7" fill="none"/>
+        </g>
+        <g fill="#affff0" class="point">
+          <circle cx="-130" cy="-3" r="4"/><circle cx="79" cy="21" r="3.5"/><circle cx="29" cy="-49" r="3"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(34 0)" font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+      <g transform="translate(1 39)">
+        <path d="M0 12L21 1L42 12L21 23Z" fill="#71f6d1"/>
+        <path d="M0 20L21 31L42 20M0 28L21 39L42 28" stroke="#4cc4cf" stroke-width="3.8" fill="none"/>
+        <text x="65" y="27" fill="#96e9da" font-family="Consolas, monospace" font-size="20" font-weight="600" letter-spacing="0.6">COMPUTER SCIENCE / 2027</text>
+      </g>
+      <text x="-4" y="158" textLength="371" lengthAdjust="spacingAndGlyphs" font-size="62" font-weight="700" letter-spacing="-2.6" fill="#f4f9fb">Mokshagna D</text>
+      <text y="217" font-size="30" fill="#d0e1e7">Machine learning</text><text y="254" font-size="30" fill="#d0e1e7">Computer vision</text>
+    </g>
+  </g>
+</svg>

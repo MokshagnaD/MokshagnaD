@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="292" viewBox="0 0 540 292" role="img" aria-labelledby="title desc">
+  <title id="title">Research paper search</title>
+  <desc id="desc">Of the three setups shown, BM25 scored 0.430, dense retrieval 0.491 and hybrid retrieval 0.509. All bars start at zero.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".9">
+      <stop stop-color="#0b302f"/><stop offset="1" stop-color="#0a141e"/>
+    </linearGradient>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#72f3d0" stop-opacity=".36"/><stop offset="1" stop-color="#72f3d0" stop-opacity=".015"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="538" height="290" fill="url(#panel)" rx="21" stroke="#72f3d0" stroke-opacity=".28" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, Liberation Sans, sans-serif" fill="#f2f9ff">
+    <text x="30" y="55" font-size="35" font-weight="700" letter-spacing="-1.1">Research paper search</text>
+    <text x="31" y="93" fill="#bed2df" font-size="24">Mean reciprocal rank on QASPER</text>
+    <path d="M482 56l23-23m-20 0h20v20" fill="none" stroke="#72f3d0" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(31 140)">
+      <text y="9" font-size="27" fill="#e0ecf2">BM25</text>
+      <rect x="111" y="-9" width="212.85" height="18" rx="3" fill="#8baebe"/>
+      <text x="477" y="9" text-anchor="end" font-size="27" font-family="Consolas, monospace" fill="#e0ecf2">0.430</text>
+    </g>
+<g transform="translate(31 192)">
+      <text y="9" font-size="27" fill="#e0ecf2">Dense</text>
+      <rect x="111" y="-9" width="243.04" height="18" rx="3" fill="#8baebe"/>
+      <text x="477" y="9" text-anchor="end" font-size="27" font-family="Consolas, monospace" fill="#e0ecf2">0.491</text>
+    </g>
+<g transform="translate(31 244)">
+      <text y="9" font-size="27" fill="#72f3d0">Hybrid</text>
+      <rect x="111" y="-9" width="251.96" height="18" rx="3" fill="#72f3d0"/>
+      <text x="477" y="9" text-anchor="end" font-size="27" font-family="Consolas, monospace" fill="#72f3d0">0.509</text>
+    </g>
+  </g>
+</svg>

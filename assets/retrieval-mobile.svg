@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-labelledby="title">
+  <title id="title">Paper search · 0.509 MRR on QASPER</title>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#0b302f"/><stop offset="1" stop-color="#0a141e"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="338" height="198" fill="url(#bg)" rx="18" stroke="#72f3d0" stroke-opacity=".35" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+    <text x="22" y="49" font-size="30" font-weight="700" fill="#eff9ff" letter-spacing="-.6">Paper search</text>
+    <path d="M290 49l22-22m-19 0h19v19" fill="none" stroke="#72f3d0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="19" y="127" font-size="73" font-weight="700" fill="#72f3d0" letter-spacing="-3">0.509</text>
+    <text x="22" y="172" font-size="26" fill="#d6e4f3">MRR on QASPER</text>
+  </g>
+</svg>
