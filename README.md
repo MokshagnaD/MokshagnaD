@@ -1,53 +1,40 @@
-<img src="assets/profile-banner.svg" width="100%" alt="Mokshagna D · Engineering portfolio · Applied ML, data engineering and secure systems">
+<img src="assets/profile-banner.svg" width="100%" alt="Mokshagna D — Engineering student working on machine learning, data and security">
 
-[Featured projects](#featured-projects) · [Tools](#tools) · [GitHub activity](#github-activity)
+## [Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant)
 
-I’m an engineering student interested in training and evaluating ML models, working with data at scale, and building secure systems.
+I built a local app for asking questions across research papers. Each answer cites specific pages so you can check it against the original PDFs.
 
-## Featured projects
+I tested **8 retrieval strategies** on QASPER. On 131 scored questions, hybrid search without reranking had the highest mean reciprocal rank (0.509). Retrieval took **33 ms** per query.
 
-### Machine learning and data engineering
+`Python`  `FastAPI`  `React`  `ChromaDB`  `Ollama`
 
-| Project | What it explores |
-| --- | --- |
-| [Network Intrusion Detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS) | Compare baseline and augmented training for an XGBoost network traffic classifier. |
-| [Flight Delay Analysis](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML) | Explore airline on-time performance by joining flight, carrier, and aircraft data in Spark. |
+## More projects
 
-<details>
-<summary>Inside Network Intrusion Detection</summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG">Nukkad Natak Studio</a></strong>
+      <p>Writes street plays in English and one of nine Indian languages, with dialogue side by side.</p>
+      <code>Streamlit</code> <code>Hybrid RAG</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS">Network Intrusion Detection</a></strong>
+      <p>Tests whether training on synthetic traffic helps a model detect intrusions in real traffic.</p>
+      <code>XGBoost</code> <code>AC-WGAN-GP</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML">Flight Delay Analysis</a></strong>
+      <p>Uses flight and aircraft records to compare reasons for delays across airlines.</p>
+      <code>Apache Spark</code> <code>Parquet</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/MokshagnaD/Secure-IOT-Smart-Office">Secure IoT Smart Office</a></strong>
+      <p>Simulates how an office checks who can unlock doors or adjust the thermostat.</p>
+      <code>Python</code> <code>TLS</code> <code>RBAC</code>
+    </td>
+  </tr>
+</table>
 
-The project includes an XGBoost baseline, an AC-WGAN-GP data augmentation pipeline, and a dashboard for inspecting predictions.
-
-</details>
-
-<details>
-<summary>Inside Flight Delay Analysis</summary>
-
-The coursework repository joins three datasets as Spark DataFrames and reuses Parquet files partitioned by airline code.
-
-</details>
-
-### Secure systems
-
-| Project | What it explores |
-| --- | --- |
-| [Secure IoT Smart Office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office) | Simulate how an office gateway authenticates devices and controls access to locks and sensors. |
-
-<details>
-<summary>Inside Secure IoT Smart Office</summary>
-
-The Python simulation models an office entrance, a server-room lock, and environmental sensors. The gateway uses encrypted messages and role-based access checks.
-
-</details>
-
-## Tools
-
-| Area | Tools and methods |
-| --- | --- |
-| Machine learning | Python · XGBoost · AC-WGAN-GP |
-| Data engineering | Apache Spark · DataFrames · Parquet |
-| Secure systems | Python · Cryptography · Role-based access control |
-
-## GitHub activity
-
-[View my contributions](https://github.com/MokshagnaD#contributions) · [Browse all repositories](https://github.com/MokshagnaD?tab=repositories)
+[Browse all repositories →](https://github.com/MokshagnaD?tab=repositories)
