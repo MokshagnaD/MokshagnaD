@@ -1,12 +1,12 @@
+<p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-mobile.svg">
   <img width="100%" src="assets/profile-banner.svg" alt="Mokshagna D · Machine learning and computer vision · Computer Science, KLE Technological University, Hubballi · Class of 2027">
 </picture>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mokshagnaa-d/"><img width="31%" src="assets/link-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://github.com/MokshagnaD?tab=repositories"><img width="31%" src="assets/link-repos.svg" alt="Repositories"></a>
-  <a href="#research"><img width="31%" src="assets/link-research.svg" alt="Research"></a>
+  <a href="https://www.linkedin.com/in/mokshagnaa-d/"><img width="33%" src="assets/link-linkedin.svg" alt="LinkedIn"></a><a href="https://github.com/MokshagnaD?tab=repositories"><img width="33%" src="assets/link-repos.svg" alt="Repositories"></a><a href="#research"><img width="33%" src="assets/link-research.svg" alt="Research"></a>
 </p>
 
 I’m **Mokshagna**, a Computer Science student at **KLE Technological University**. I build tools that help readers trace answers back to the right page in a paper. I also train computer vision models to turn CT scans into 3D meshes.
