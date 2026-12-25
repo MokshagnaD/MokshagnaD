@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mokshagnaa-d/"><img width="33%" src="assets/link-linkedin.svg" alt="LinkedIn"></a><a href="https://github.com/MokshagnaD?tab=repositories"><img width="33%" src="assets/link-repos.svg" alt="Repositories"></a><a href="#research"><img width="33%" src="assets/link-research.svg" alt="Research"></a>
+  <a href="https://www.linkedin.com/in/mokshagnaa-d/"><picture><source media="(max-width: 600px)" srcset="assets/link-linkedin-mobile.svg"><img width="25%" src="assets/link-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://github.com/MokshagnaD/MokshagnaD/raw/refs/heads/main/Mokshagna_D_Resume.pdf"><picture><source media="(max-width: 600px)" srcset="assets/link-resume-mobile.svg"><img width="25%" src="assets/link-resume.svg" alt="Download Mokshagna D’s résumé (PDF)"></picture></a><a href="https://github.com/MokshagnaD?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/link-repos-mobile.svg"><img width="25%" src="assets/link-repos.svg" alt="Repositories"></picture></a><a href="#research"><picture><source media="(max-width: 600px)" srcset="assets/link-research-mobile.svg"><img width="25%" src="assets/link-research.svg" alt="Research"></picture></a>
 </p>
 
 I’m **Mokshagna**, a Computer Science student at **KLE Technological University**. I build tools that help readers trace answers back to the right page in a paper. I also train computer vision models to turn CT scans into 3D meshes.
@@ -15,7 +15,7 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 
 <a href="https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant"><picture><source media="(max-width: 600px)" srcset="assets/paper-search-mobile.svg"><img width="100%" src="assets/paper-search.svg" alt="Hybrid RAG Research Assistant. Ask questions across PDFs and check the cited pages. Hybrid search averaged 33 ms per retrieval on QASPER. Built with BM25, BGE, Ollama and FastAPI."></picture></a>
 
-[Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant) · [Eight retrieval methods on 131 QASPER questions](notes/retrieval.md)
+[Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant) · [Watch the demo](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant#demo) · [Eight retrieval methods on 131 QASPER questions](notes/retrieval.md)
 
 <a href="https://github.com/MokshagnaD/3D-Skull-Reconstruction"><picture><source media="(max-width: 600px)" srcset="assets/ct-model-mobile.svg"><img width="100%" src="assets/ct-model.svg" alt="3D skull reconstruction. A 3D Attention U-Net segments skulls in CT scans. Validation Dice reached 0.952 after 50 epochs. Built with PyTorch, SimpleITK and marching cubes."></picture></a>
 
@@ -44,7 +44,7 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 
 <a href="https://github.com/MokshagnaD/Automated-Resistor-Identification"><picture><source media="(max-width: 600px)" srcset="assets/resistor-mobile.svg"><img width="100%" src="assets/resistor.svg" alt="Automated resistor classification · CVR 2026, NIT Goa · 1,681 images, 15 resistor values, eight neural networks."></picture></a>
 
-I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at CVR 2026 at NIT Goa. The [two-class EfficientNet example](https://github.com/MokshagnaD/Automated-Resistor-Identification/blob/main/train_improved.py) shows how the training pipeline distinguishes 6.8 kΩ and 10 kΩ resistors.
+I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at [CVR 2026 at NIT Goa](https://scrs.in/conference/cvr2026/page/cvr_2026_program_schedule). The [two-class EfficientNet example](https://github.com/MokshagnaD/Automated-Resistor-Identification/blob/main/train_improved.py) shows how the training pipeline distinguishes 6.8 kΩ and 10 kΩ resistors.
 
 ## Technical toolkit
 

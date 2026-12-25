@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387" height="82" viewBox="-10 0 387 82" role="img" aria-labelledby="title desc">
+<title id="title">Résumé</title>
+<desc id="desc">Open Résumé</desc>
+<defs>
+ <linearGradient id="night" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#201915"/><stop offset=".47" stop-color="#332615"/><stop offset="1" stop-color="#211b14"/></linearGradient>
+ <linearGradient id="gold" x1=".11" y1=".05" x2=".88" y2=".85"><stop stop-color="#ffdf9e"/><stop offset=".29" stop-color="#ffce75"/><stop offset=".55" stop-color="#fff8ea"/><stop offset=".83" stop-color="#3fbbfb"/><stop offset="1" stop-color="#ffae5f"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2=".4"><stop stop-color="#936538"/><stop offset=".45" stop-color="#163d74"/><stop offset="1" stop-color="#2b7caf"/></linearGradient>
+ <linearGradient id="trail"><stop stop-color="#ffce75" stop-opacity="0"/><stop offset=".52" stop-color="#ffce75" stop-opacity=".7"/><stop offset="1" stop-color="#ffae5f" stop-opacity="0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#cc7b0f" stop-opacity=".56"/><stop offset=".54" stop-color="#1d4fc1" stop-opacity=".3"/><stop offset="1" stop-color="#ab560a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="nebula"><stop stop-color="#ab560a" stop-opacity=".34"/><stop offset="1" stop-color="#684711" stop-opacity="0"/></radialGradient>
+ <radialGradient id="flare"><stop stop-color="#fff8ea"/><stop offset=".16" stop-color="#ffce75" stop-opacity=".95"/><stop offset="1" stop-color="#ffbd31" stop-opacity="0"/></radialGradient>
+ <clipPath id="cut"><rect width="367" height="82" rx="18"/></clipPath>
+</defs>
+
+<g clip-path="url(#cut)">
+<rect x="0" y="0" width="367" height="82" rx="18" fill="url(#night)" />
+<ellipse cx="36" cy="20" rx="147" ry="120" fill="url(#light)" opacity=".76"/><g transform="translate(44 41) scale(.85)" fill="none" stroke="url(#gold)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-15-21H5L16-10V21H-15ZM5-21V-10H16M-8-3H8M-8 4H8M-8 11H2"/></g><text x="185" y="52" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="33" fill="#fff8ea" text-anchor="middle" font-weight="600">Résumé</text><path transform="translate(328 41) scale(0.87)" d="M0-15V5M-8-3L0 5L8-3M-12 6V13H12V6" stroke="#ffdf9e" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="1" y="1" width="365" height="80" rx="17" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>

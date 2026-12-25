@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="132" viewBox="0 0 208 132" role="img" aria-labelledby="t">
+<title id="t">LinkedIn</title>
+<defs><linearGradient id="gold"><stop stop-color="#f7fafc"/><stop offset=".65" stop-color="#8ec8ff"/></linearGradient>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#113460"/><stop offset="1" stop-color="#0c1626"/></linearGradient></defs>
+<rect x="6" y="2" width="196" height="128" rx="17" fill="url(#bg)" stroke="#8ec8ff" stroke-opacity=".56" stroke-width="2.5"/>
+<g transform="translate(104 43) scale(1.1)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="-21" y="-21" width="42" height="42" rx="5" fill="url(#gold)" stroke="none"/><circle cx="-11.8" cy="-11.9" r="3.6" fill="#061129" stroke="none"/><path d="M-12-4V13M-1-4V13M0 3C0-7 13-7 13 2V13" stroke-width="6.3" stroke="#061129" stroke-linecap="butt"/></g>
+<text x="104" y="106" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#f8faff">LinkedIn</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="132" viewBox="0 0 208 132" role="img" aria-labelledby="t">
+<title id="t">Repositories</title>
+<defs><linearGradient id="gold"><stop stop-color="#f7fafc"/><stop offset=".65" stop-color="#6cf0ca"/></linearGradient>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#074238"/><stop offset="1" stop-color="#0c1626"/></linearGradient></defs>
+<rect x="6" y="2" width="196" height="128" rx="17" fill="url(#bg)" stroke="#6cf0ca" stroke-opacity=".56" stroke-width="2.5"/>
+<g transform="translate(104 43) scale(1.1)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-11-20H18V12H-11Q-17 12-17 18V-14Q-17-20-11-20ZM-17 18Q-17 22-11 22H18V12M-8-10H8M-8-3H4"/></g>
+<text x="104" y="106" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#f8faff">Repositories</text>
+</svg>

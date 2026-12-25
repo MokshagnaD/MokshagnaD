@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="132" viewBox="0 0 208 132" role="img" aria-labelledby="t">
+<title id="t">Résumé</title>
+<defs><linearGradient id="gold"><stop stop-color="#f7fafc"/><stop offset=".65" stop-color="#ffce75"/></linearGradient>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#473116"/><stop offset="1" stop-color="#0c1626"/></linearGradient></defs>
+<rect x="6" y="2" width="196" height="128" rx="17" fill="url(#bg)" stroke="#ffce75" stroke-opacity=".56" stroke-width="2.5"/>
+<g transform="translate(104 43) scale(1.1)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-15-21H5L16-10V21H-15ZM5-21V-10H16M-8-3H8M-8 4H8M-8 11H2"/></g>
+<text x="104" y="106" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#f8faff">Résumé</text>
+</svg>
