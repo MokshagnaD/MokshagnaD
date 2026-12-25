@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367" height="82" viewBox="0 0 367 82" role="img" aria-labelledby="title desc">
+<title id="title">Research</title>
+<desc id="desc">Open Research</desc>
+<defs>
+ <linearGradient id="night" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#160f1b"/><stop offset=".47" stop-color="#211321"/><stop offset="1" stop-color="#140f1d"/></linearGradient>
+ <linearGradient id="gold" x1=".11" y1=".05" x2=".88" y2=".85"><stop stop-color="#ffdec3"/><stop offset=".29" stop-color="#edaa7e"/><stop offset=".55" stop-color="#ffedce"/><stop offset=".83" stop-color="#cc785d"/><stop offset="1" stop-color="#f5ac99"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2=".4"><stop stop-color="#814e54"/><stop offset=".45" stop-color="#482b41"/><stop offset="1" stop-color="#855461"/></linearGradient>
+ <linearGradient id="trail"><stop stop-color="#ffbe8b" stop-opacity="0"/><stop offset=".52" stop-color="#f19c7e" stop-opacity=".7"/><stop offset="1" stop-color="#ffbbe5" stop-opacity="0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#a94653" stop-opacity=".56"/><stop offset=".54" stop-color="#74273f" stop-opacity=".3"/><stop offset="1" stop-color="#612053" stop-opacity="0"/></radialGradient>
+ <radialGradient id="nebula"><stop stop-color="#7e397e" stop-opacity=".34"/><stop offset="1" stop-color="#49265a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="flare"><stop stop-color="#fffae4"/><stop offset=".16" stop-color="#ffbd83" stop-opacity=".95"/><stop offset="1" stop-color="#ff6434" stop-opacity="0"/></radialGradient>
+ <clipPath id="cut"><rect width="367" height="82" rx="18"/></clipPath>
+</defs>
+
+<g clip-path="url(#cut)">
+<rect x="0" y="0" width="367" height="82" rx="18" fill="url(#night)" />
+<ellipse cx="36" cy="20" rx="147" ry="120" fill="url(#light)" opacity=".76"/><g transform="translate(44 41) scale(0.83)" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M-9-20H9M-6-19V-6L-19 15Q-22 21-14 21H14Q22 21 19 15L6-6V-19M-12 5C-5 1 7 10 12 5"/><circle cx="-3" cy="13" r="1.25"/></g><text x="185" y="52" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="33" fill="#fff2e5" text-anchor="middle" font-weight="600">Research</text><path transform="translate(328 41) scale(0.87)" d="M-10 10L10-10M-9-10H10V9" stroke="#ffceac" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="1" y="1" width="365" height="80" rx="17" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>

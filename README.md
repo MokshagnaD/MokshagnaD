@@ -1,43 +1,55 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-mobile.svg">
-  <img src="assets/profile-banner.svg" width="100%" alt="Mokshagna D · Computer Science, Class of 2027 · Machine learning and computer vision">
+  <img width="100%" src="assets/profile-banner.svg" alt="Mokshagna D · Machine learning and computer vision · Computer Science, KLE Technological University, Hubballi · Class of 2027">
 </picture>
 
-I’m **Mokshagna**, a Computer Science student at **KLE Technological University** in Hubballi. I work on information retrieval and medical imaging. I train models in PyTorch and build web apps with FastAPI and React.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mokshagnaa-d/"><img width="31%" src="assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/MokshagnaD?tab=repositories"><img width="31%" src="assets/link-repos.svg" alt="Repositories"></a>
+  <a href="#research"><img width="31%" src="assets/link-research.svg" alt="Research"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/mokshagnaa-d/)  ·  [All repositories](https://github.com/MokshagnaD?tab=repositories)  ·  [Research](#research)
+I’m **Mokshagna**, a Computer Science student at **KLE Technological University**. I build tools that help readers trace answers back to the right page in a paper. I also train computer vision models to turn CT scans into 3D meshes.
 
 ## Featured work
 
-<a href="notes/retrieval.md"><picture><source media="(max-width: 600px)" srcset="assets/retrieval-mobile.svg"><img width="49%" src="assets/retrieval.svg" alt="Read the retrieval study. Hybrid search scored 0.509 mean reciprocal rank, compared with 0.430 for the BM25 baseline."></picture></a> <a href="notes/reconstruction.md"><picture><source media="(max-width: 600px)" srcset="assets/segmentation-mobile.svg"><img width="49%" src="assets/segmentation.svg" alt="Read the 3D reconstruction study. Validation Dice rose from 0.807 to 0.952 across 50 epochs."></picture></a>
+<a href="https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant"><picture><source media="(max-width: 600px)" srcset="assets/paper-search-mobile.svg"><img width="100%" src="assets/paper-search.svg" alt="Hybrid RAG Research Assistant. Ask questions across PDFs and check the cited pages. Hybrid search averaged 33 ms per retrieval on QASPER. Built with BM25, BGE, Ollama and FastAPI."></picture></a>
 
-**[Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant)** · [Results](notes/retrieval.md)  
-I built a local app that answers questions across PDFs and cites the source pages. I tested eight retrieval methods on QASPER. Hybrid search had the highest mean reciprocal rank across 131 scored questions and averaged **33 ms** per search.
+[Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant) · [Eight retrieval methods on 131 QASPER questions](notes/retrieval.md)
 
-**[3D Skull Reconstruction](https://github.com/MokshagnaD/3D-Skull-Reconstruction)** · [Method](notes/reconstruction.md)  
-I trained a 3D Attention U-Net to segment skulls in CT scans, then converted the masks into STL meshes. The final validation Dice score was **0.952**.
+<a href="https://github.com/MokshagnaD/3D-Skull-Reconstruction"><picture><source media="(max-width: 600px)" srcset="assets/ct-model-mobile.svg"><img width="100%" src="assets/ct-model.svg" alt="3D skull reconstruction. A 3D Attention U-Net segments skulls in CT scans. Validation Dice reached 0.952 after 50 epochs. Built with PyTorch, SimpleITK and marching cubes."></picture></a>
 
-## Selected projects
+[3D Skull Reconstruction](https://github.com/MokshagnaD/3D-Skull-Reconstruction) · [From CT scans to STL meshes](notes/reconstruction.md)
 
-| Project | What I built |
-| :--- | :--- |
-| [Brain MRI analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection) | A DenseNet121 classifier and a U-Net that outlines tumor regions in MRI slices. |
-| [Nukkad Natak Studio](https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG) | A script generator that aligns dialogue in English and one of nine Indian languages for rehearsals. |
-| [Network intrusion detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS) | An XGBoost classifier for six traffic classes. The baseline reached [97.12% accuracy on 96,000 real test flows](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS/blob/main/results/evaluation_metrics.json). |
-| [Secure IoT office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office) | A Python simulation that checks staff permissions for door locks and climate controls. |
+<a href="https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS"><picture><source media="(max-width: 600px)" srcset="assets/traffic-mobile.svg"><img width="100%" src="assets/traffic.svg" alt="Network intrusion detection. I compared two classifiers on 96,000 real traffic flows. The XGBoost baseline reached 97.12% accuracy."></picture></a>
+
+[Network Intrusion Detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS) · [Baseline and augmented model results](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS/blob/main/results/evaluation_metrics.json)
+
+<details>
+<summary><strong>More projects</strong></summary>
+
+- [Brain MRI analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection) combines DenseNet121 for classification with U-Net for segmentation.
+- [Nukkad Natak Studio](https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG) generates bilingual rehearsal scripts in English and one of nine Indian languages.
+- [Secure IoT office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office) simulates staff permissions for door locks and climate controls.
+- [Flight delay analysis](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML) uses Spark to compare airline delay patterns.
+- [Luxora Ledger](https://github.com/MokshagnaD/Luxora-Ledger) models escrow payments and purchase-verified reviews in a local marketplace.
+- [Movie ticket booking](https://github.com/MokshagnaD/Movie_Ticket_Booking) lets viewers select cinema seats and download tickets with QR codes.
+
+</details>
 
 ## Research
 
-I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at CVR 2026 at NIT Goa. We compared eight neural networks on 1,681 images across 15 resistor values.
+<a href="https://github.com/MokshagnaD/Automated-Resistor-Identification"><picture><source media="(max-width: 600px)" srcset="assets/resistor-mobile.svg"><img width="100%" src="assets/resistor.svg" alt="Automated resistor classification · CVR 2026, NIT Goa · 1,681 images, 15 resistor values, eight neural networks."></picture></a>
 
-[Two-class EfficientNet example](https://github.com/MokshagnaD/Automated-Resistor-Identification/blob/main/train_improved.py)
+I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at CVR 2026 at NIT Goa. The [two-class EfficientNet example](https://github.com/MokshagnaD/Automated-Resistor-Identification/blob/main/train_improved.py) shows how the training pipeline distinguishes 6.8 kΩ and 10 kΩ resistors.
 
-<details>
-<summary><strong>Tools and other projects</strong></summary>
+## Technical toolkit
 
-- **Machine learning** · Python, PyTorch, TensorFlow, XGBoost
-- **Retrieval and applications** · BM25, BGE, ChromaDB, Ollama, FastAPI, React
-- **Data engineering** · [Flight delay analysis with Spark and Parquet](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML)
-- **Web development** · [Luxora Ledger](https://github.com/MokshagnaD/Luxora-Ledger) · [Movie ticket booking](https://github.com/MokshagnaD/Movie_Ticket_Booking)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
+  <img width="100%" src="assets/toolkit.svg" alt="Machine learning — Python, PyTorch, TensorFlow, XGBoost. Retrieval — BM25, BGE, ChromaDB, Ollama. Applications — FastAPI, React, Streamlit. Data — Apache Spark, SQLite, Parquet.">
+</picture>
 
-</details>
+**NPTEL certifications** · Human Computer Interaction (in Hindi) · Software Testing
+
+<a href="https://www.linkedin.com/in/mokshagnaa-d/"><picture><source media="(max-width: 600px)" srcset="assets/connect-mobile.svg"><img width="100%" src="assets/connect.svg" alt="Connect with Mokshagna D on LinkedIn"></picture></a>
