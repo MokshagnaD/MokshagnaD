@@ -45,7 +45,7 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
   `PyTorch` `SimpleITK` `Marching cubes` `Trimesh`
 - **[Brain MRI Analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection)** — Classify MRI slices and compare predicted tumor regions with reference masks from BraTS 2020.  
   `PyTorch` `DenseNet121` `U-Net` `HDF5`
-- **[Automated Resistor Identification](https://github.com/MokshagnaD/Automated-Resistor-Identification)** — Recognize 6.8 kΩ and 10 kΩ resistors in photos and interpret their color bands.  
+- **[Automated Resistor Identification](https://github.com/MokshagnaD/Automated-Resistor-Identification)** — Classify resistors from photographs across **15 resistance classes**, ranging from 1 Ω to 100 kΩ.  
   `TensorFlow` `EfficientNet-B3` `OpenCV`
 
 ### Data and security
@@ -74,7 +74,7 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 
 <a href="https://github.com/MokshagnaD/Automated-Resistor-Identification"><picture><source media="(max-width: 600px)" srcset="assets/resistor-mobile.svg"><img width="100%" src="assets/resistor.svg" alt="Automated resistor classification · CVR 2026, NIT Goa · 1,681 images, 15 resistor values, eight neural networks."></picture></a>
 
-I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at [CVR 2026 at NIT Goa](https://scrs.in/conference/cvr2026/page/cvr_2026_program_schedule). The [two-class EfficientNet example](https://github.com/MokshagnaD/Automated-Resistor-Identification/blob/main/train_improved.py) shows how the training pipeline distinguishes 6.8 kΩ and 10 kΩ resistors.
+I co-authored **A Dataset-Driven Deep Learning Framework for Automated Resistor Value Classification**, presented at [CVR 2026 at NIT Goa](https://scrs.in/conference/cvr2026/page/cvr_2026_program_schedule). We compared eight convolutional neural networks on **1,681 labeled images across 15 resistance classes**. ConvNeXt-Tiny achieved the highest accuracy in the study. [Explore the dataset and methods](https://github.com/MokshagnaD/Automated-Resistor-Identification#conference-research).
 
 ## Technical toolkit
 
