@@ -30,13 +30,43 @@ I’m **Mokshagna**, a Computer Science student at **KLE Technological Universit
 [Network Intrusion Detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS) · [Baseline and augmented model results](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS/blob/main/results/evaluation_metrics.json)
 
 <details>
-<summary><strong>More projects</strong></summary>
+<summary><strong>All 12 projects and technologies</strong></summary>
 
-- [Nukkad Natak Studio](https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG) generates bilingual rehearsal scripts in English and one of nine Indian languages.
-- [Secure IoT office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office) simulates staff permissions for door locks and climate controls.
-- [Flight delay analysis](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML) uses Spark to compare airline delay patterns.
-- [Luxora Ledger](https://github.com/MokshagnaD/Luxora-Ledger) models escrow payments and purchase-verified reviews in a local marketplace.
-- [Movie ticket booking](https://github.com/MokshagnaD/Movie_Ticket_Booking) lets viewers select cinema seats and download tickets with QR codes.
+### AI and information retrieval
+
+- **[Hybrid RAG Research Assistant](https://github.com/MokshagnaD/Hybrid-Rag-Research-Assistant)** — Search multiple PDFs, verify answers against cited pages and compare eight retrieval methods on QASPER.  
+  `FastAPI` `React` `BM25` `ChromaDB` `Ollama`
+- **[Nukkad Natak Studio](https://github.com/MokshagnaD/Bilingual-Street-Theatre-RAG)** — Generate a rehearsal script in English and one of nine Indian languages, with timed scenes and a Word export.  
+  `Python` `Hybrid RAG` `NLP` `DOCX`
+
+### Computer vision
+
+- **[3D Skull Reconstruction](https://github.com/MokshagnaD/3D-Skull-Reconstruction)** — Segment a CT volume with a 3D attention U-Net and turn the resulting mask into an STL mesh.  
+  `PyTorch` `SimpleITK` `Marching cubes` `Trimesh`
+- **[Brain MRI Analysis](https://github.com/MokshagnaD/AI-Based-Tumor-Detection)** — Classify MRI slices and compare predicted tumor regions with reference masks from BraTS 2020.  
+  `PyTorch` `DenseNet121` `U-Net` `HDF5`
+- **[Automated Resistor Identification](https://github.com/MokshagnaD/Automated-Resistor-Identification)** — Recognize 6.8 kΩ and 10 kΩ resistors in photos and interpret their color bands.  
+  `TensorFlow` `EfficientNet-B3` `OpenCV`
+
+### Data and security
+
+- **[Network Intrusion Detection](https://github.com/MokshagnaD/AC-WGAN-GP-Network-IDS)** — Compare six-class traffic classifiers trained with and without synthetic data on 96,000 real test flows.  
+  `Python` `XGBoost` `AC-WGAN-GP`
+- **[Flight Delay Analysis](https://github.com/MokshagnaD/Flight-Delay-Bigdata-Spark-ML)** — Study airline delay patterns at scale and evaluate predictions against recorded flight outcomes.  
+  `Apache Spark` `Python` `XGBoost`
+- **[Secure IoT Office](https://github.com/MokshagnaD/Secure-IOT-Smart-Office)** — Simulate how staff roles govern access to office locks and climate controls.  
+  `Python` `IoT` `Role-based access control`
+
+### Web applications
+
+- **[Luxora Ledger](https://github.com/MokshagnaD/Luxora-Ledger)** — Test escrow payments, dispute resolution and purchase-verified reviews in a local marketplace.  
+  `Solidity` `React` `Express` `MongoDB`
+- **[Movie Ticket Booking](https://github.com/MokshagnaD/Movie_Ticket_Booking)** — Select seats, lock them during checkout and download PDF tickets with QR codes.  
+  `React` `JavaScript` `QR codes`
+- **[Mobile Recharge](https://github.com/MokshagnaD/Mobile_Recharge_Application)** — Manage mobile recharges, refund requests, notifications and support tickets.  
+  `React` `Node.js` `Express` `MongoDB`
+- **[Sakshi Tours & Travels](https://github.com/MokshagnaD/Sakshi_Tours_Travels)** — Browse tour packages and manage travel reservations through a full-stack booking app.  
+  `React` `Vite` `Express` `MongoDB`
 
 </details>
 
